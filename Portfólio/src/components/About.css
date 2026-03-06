@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Noelle';
+    src: url('../fonts/noelle.otf.woff2') format('woff2');
+}
+
+h2 {
+    font-family: 'Noelle', sans-serif;
+}
