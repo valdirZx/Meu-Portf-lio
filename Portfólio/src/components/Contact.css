@@ -1,0 +1,184 @@
+@font-face {
+    font-family: 'Noelle';
+    src: url('../fonts/noelle.otf.woff2') format('woff2');
+}
+
+/* SECTION */
+.contact-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 40px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* BATTLE BOX */
+.contact-box {
+    position: relative;
+    width: 100%;
+    max-width: 680px;
+    background: rgba(0, 0, 0, 0.82);
+    border: 3px solid #ffffff;
+    padding: 52px 56px;
+    box-sizing: border-box;
+}
+
+/* Cantos pixel-style */
+.box-corner {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: #000000;
+    border: 3px solid #ffffff;
+}
+
+.box-corner--tl {
+    top: -5px;
+    left: -5px;
+}
+
+.box-corner--tr {
+    top: -5px;
+    right: -5px;
+}
+
+.box-corner--bl {
+    bottom: -5px;
+    left: -5px;
+}
+
+.box-corner--br {
+    bottom: -5px;
+    right: -5px;
+}
+
+/* INNER */
+.contact-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+/* TÍTULO */
+.contact-title {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 0.04em;
+    margin: 0;
+}
+
+/* FORM */
+.contact-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* INPUT GROUP */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border-left: 3px solid transparent;
+    padding-left: 10px;
+    transition: border-color 0.2s;
+}
+
+.input-group--active {
+    border-left-color: #ff6060;
+}
+
+.input-label {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.06em;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.heart {
+    color: #ff6060;
+    opacity: 0;
+    transition: opacity 0.2s;
+    font-size: 0.75rem;
+}
+
+.input-group--active .heart {
+    opacity: 1;
+}
+
+/* INPUTS */
+.contact-input {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.95rem;
+    color: #ffffff;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    padding: 8px 4px;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+    caret-color: #ff6060;
+}
+
+.contact-input::placeholder {
+    color: rgba(255, 255, 255, 0.25);
+}
+
+.contact-input:focus {
+    border-bottom-color: #ff6060;
+}
+
+.contact-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* BOTÃO */
+.submit-row {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.submit-btn {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: transparent;
+    border: 2px solid #ffffff;
+    padding: 12px 48px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.submit-btn:hover {
+    background: #ff6060;
+    border-color: #ff6060;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.submit-btn:active {
+    transform: translateY(0px);
+}
+
+/* RESPONSIVO */
+@media (max-width: 640px) {
+    .contact-box {
+        padding: 40px 28px;
+    }
+}

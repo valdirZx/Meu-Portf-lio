@@ -1,0 +1,192 @@
+@font-face {
+    font-family: 'Noelle';
+    src: url('../fonts/noelle.otf.woff2') format('woff2');
+}
+
+/* SECTION */
+.projects-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 80px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.projects-container {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+/* TÍTULO */
+.projects-title {
+    font-family: 'Noelle', sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    color: #ffffff;
+    margin: 0;
+    text-shadow: 2px 2px 0px #000;
+}
+
+/* GRID */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+}
+
+/* CARD */
+.project-card {
+    position: relative;
+    background: rgba(0, 0, 0, 0.75);
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    padding: 36px 28px 28px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: border-color 0.25s, transform 0.2s;
+    cursor: default;
+}
+
+.project-card--active {
+    border-color: #ff6060;
+    transform: translateY(-4px);
+}
+
+/* Cantos pixel */
+.card-corner {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #000;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    transition: border-color 0.25s;
+}
+
+.project-card--active .card-corner {
+    border-color: #ff6060;
+}
+
+.card-corner--tl {
+    top: -3px;
+    left: -3px;
+}
+
+.card-corner--tr {
+    top: -3px;
+    right: -3px;
+}
+
+.card-corner--bl {
+    bottom: -3px;
+    left: -3px;
+}
+
+.card-corner--br {
+    bottom: -3px;
+    right: -3px;
+}
+
+/* NÚMERO */
+.card-number {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.2);
+    letter-spacing: 0.1em;
+    transition: color 0.25s;
+}
+
+.project-card--active .card-number {
+    color: rgba(255, 96, 96, 0.5);
+}
+
+/* CONTEÚDO */
+.card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-heart {
+    color: #ff6060;
+    font-size: 0.8rem;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.project-card--active .card-heart {
+    opacity: 1;
+}
+
+.card-title {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 1rem;
+    color: #ffffff;
+    margin: 0;
+    letter-spacing: 0.04em;
+}
+
+.card-desc {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.55);
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* TECHS */
+.card-tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.tech-item {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.72rem;
+    color: #ff6060;
+    border: 1px solid rgba(255, 96, 96, 0.4);
+    padding: 3px 10px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+/* BOTÃO */
+.card-btn {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.4);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 16px;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.project-card--active .card-btn {
+    color: #ff6060;
+    border-top-color: rgba(255, 96, 96, 0.3);
+}
+
+/* RESPONSIVO */
+@media (max-width: 640px) {
+    .projects-section {
+        padding: 80px 24px;
+    }
+}

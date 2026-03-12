@@ -1,0 +1,194 @@
+@font-face {
+    font-family: 'Noelle';
+    src: url('../fonts/noelle.otf.woff2') format('woff2');
+}
+
+/* FOOTER */
+.footer-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 40px 40px;
+    box-sizing: border-box;
+}
+
+/* BOX PRINCIPAL */
+.footer-box {
+    width: 100%;
+    max-width: 1000px;
+    background: rgba(10, 10, 10, 0.9);
+    border: 3px solid #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 64px 72px;
+    box-sizing: border-box;
+    gap: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* TEXTO LADO ESQUERDO */
+.footer-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+    max-width: 420px;
+    z-index: 1;
+}
+
+.footer-title {
+    font-family: 'Noelle', sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.2;
+    text-shadow: 2px 2px 0px #000;
+}
+
+.footer-highlight {
+    color: #ff6060;
+    text-shadow: 2px 2px 0px #000, 0 0 16px rgba(255, 96, 96, 0.4);
+}
+
+.footer-desc {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 1.8;
+    margin: 0;
+}
+
+.footer-link {
+    color: #ff6060;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: opacity 0.2s;
+}
+
+.footer-link:hover {
+    opacity: 0.75;
+}
+
+/* BOTÕES SOCIAIS */
+.footer-socials {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.footer-social-btn {
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 10px 24px;
+    transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.footer-social-btn:hover {
+    background: #ff6060;
+    border-color: #ff6060;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ÁREA DA IMAGEM — lado direito */
+.footer-image-area {
+    flex: 0 0 auto;
+    width: 320px;
+    height: 320px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+/* FORMA ANIMADA (blob) */
+.footer-blob {
+    width: 280px;
+    height: 280px;
+    background: #ff6060;
+    opacity: 0.15;
+    border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
+    animation: blob-morph 8s ease-in-out infinite;
+    position: absolute;
+}
+
+@keyframes blob-morph {
+    0% {
+        border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
+        transform: rotate(0deg) scale(1);
+    }
+
+    25% {
+        border-radius: 40% 60% 30% 70% / 60% 30% 70% 40%;
+        transform: rotate(45deg) scale(1.05);
+    }
+
+    50% {
+        border-radius: 70% 30% 50% 50% / 30% 70% 50% 60%;
+        transform: rotate(90deg) scale(0.97);
+    }
+
+    75% {
+        border-radius: 30% 70% 60% 40% / 70% 40% 60% 30%;
+        transform: rotate(135deg) scale(1.03);
+    }
+
+    100% {
+        border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
+        transform: rotate(180deg) scale(1);
+    }
+}
+
+/* Placeholder onde a imagem vai entrar */
+.footer-profile {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 0 20px rgba(255, 96, 96, 0.3));
+}
+
+/* RODAPÉ INFERIOR */
+.footer-bottom {
+    margin-top: 24px;
+    font-family: 'Determination Mono', 'Courier New', monospace;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.3);
+    letter-spacing: 0.06em;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .footer-box {
+        flex-direction: column;
+        padding: 48px 28px;
+        text-align: center;
+    }
+
+    .footer-text {
+        align-items: center;
+        max-width: 100%;
+    }
+
+    .footer-image-area {
+        width: 220px;
+        height: 220px;
+    }
+
+    .footer-blob {
+        width: 200px;
+        height: 200px;
+    }
+}
